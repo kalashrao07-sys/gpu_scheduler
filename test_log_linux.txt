@@ -36,34 +36,34 @@ test_project_files_cannot_escape_the_job_folder (e3_runtime.tests.test_e3.AgentS
 test_symlink_escape_is_rejected (e3_runtime.tests.test_e3.AgentSafetyTests.test_symlink_escape_is_rejected) ... ok
 test_user_code_refused_unless_sandbox_enabled (e3_runtime.tests.test_e3.AgentSafetyTests.test_user_code_refused_unless_sandbox_enabled) ... ok
 test_nfr4_kill_scheduler_inside_commit_5_times (e3_runtime.tests.test_e3.CrashTests.test_nfr4_kill_scheduler_inside_commit_5_times) ... ok
-test_job_runs_end_to_end_with_live_log (e3_runtime.tests.test_e3.PlatformFlowTests.test_job_runs_end_to_end_with_live_log) ... [agent] job 1 (template) started (pid 9683)
+test_job_runs_end_to_end_with_live_log (e3_runtime.tests.test_e3.PlatformFlowTests.test_job_runs_end_to_end_with_live_log) ... [agent] job 1 (template) started (pid 27984)
 [agent] job 1 failed (exit code 1): ModuleNotFoundError: No module named 'numpy'
 FAIL
-test_job_that_ignores_its_duration_is_killed (e3_runtime.tests.test_e3.PlatformFlowTests.test_job_that_ignores_its_duration_is_killed) ... [agent] job 1 (template) started (pid 9684)
+test_job_that_ignores_its_duration_is_killed (e3_runtime.tests.test_e3.PlatformFlowTests.test_job_that_ignores_its_duration_is_killed) ... [agent] job 1 (template) started (pid 27989)
 [agent] job 1 stopped: exceeded the declared duration
 ok
 test_script_job_waits_when_provider_has_scripts_off (e3_runtime.tests.test_e3.PlatformFlowTests.test_script_job_waits_when_provider_has_scripts_off) ... ok
-test_simultaneous_requests_run_by_priority_one_at_a_time (e3_runtime.tests.test_e3.PlatformFlowTests.test_simultaneous_requests_run_by_priority_one_at_a_time) ... [agent] job 2 (template) started (pid 9686)
+test_simultaneous_requests_run_by_priority_one_at_a_time (e3_runtime.tests.test_e3.PlatformFlowTests.test_simultaneous_requests_run_by_priority_one_at_a_time) ... [agent] job 2 (template) started (pid 27998)
 [agent] job 2 failed (exit code 1): ModuleNotFoundError: No module named 'numpy'
-[agent] job 1 (template) started (pid 9694)
+[agent] job 1 (template) started (pid 27999)
 [agent] job 1 failed (exit code 1): ModuleNotFoundError: No module named 'numpy'
 FAIL
-test_stop_button_kills_a_running_job (e3_runtime.tests.test_e3.PlatformFlowTests.test_stop_button_kills_a_running_job) ... [agent] job 1 (script) started (pid 9695)
+test_stop_button_kills_a_running_job (e3_runtime.tests.test_e3.PlatformFlowTests.test_stop_button_kills_a_running_job) ... [agent] job 1 (script) started (pid 28000)
 [agent] job 1 stopped by user
 ok
-test_terminal_relay_between_browser_and_job_sandbox (e3_runtime.tests.test_e3.PlatformFlowTests.test_terminal_relay_between_browser_and_job_sandbox) ... [agent] job 1 (script) started (pid 9698)
+test_terminal_relay_between_browser_and_job_sandbox (e3_runtime.tests.test_e3.PlatformFlowTests.test_terminal_relay_between_browser_and_job_sandbox) ... [agent] job 1 (script) started (pid 28005)
 [agent] job 1 stopped by user
 ok
-test_user_script_runs_from_editor_project_and_streams_output (e3_runtime.tests.test_e3.PlatformFlowTests.test_user_script_runs_from_editor_project_and_streams_output) ... [agent] job 1 (script) started (pid 9701)
+test_user_script_runs_from_editor_project_and_streams_output (e3_runtime.tests.test_e3.PlatformFlowTests.test_user_script_runs_from_editor_project_and_streams_output) ... [agent] job 1 (script) started (pid 28009)
 [agent] job 1 finished
 ok
-test_agent_restart_kills_orphans_and_server_requeues (e3_runtime.tests.test_e3.ProviderFailureTests.test_agent_restart_kills_orphans_and_server_requeues) ... [agent] job 1 (template) started (pid 9702)
+test_agent_restart_kills_orphans_and_server_requeues (e3_runtime.tests.test_e3.ProviderFailureTests.test_agent_restart_kills_orphans_and_server_requeues) ... [agent] job 1 (template) started (pid 28014)
 ok
-test_bad_token_and_foreign_job_are_refused (e3_runtime.tests.test_e3.ProviderFailureTests.test_bad_token_and_foreign_job_are_refused) ... [agent] job 1 (template) started (pid 9705)
+test_bad_token_and_foreign_job_are_refused (e3_runtime.tests.test_e3.ProviderFailureTests.test_bad_token_and_foreign_job_are_refused) ... [agent] job 1 (template) started (pid 28015)
 ok
-test_offline_provider_jobs_are_requeued_and_not_scheduled (e3_runtime.tests.test_e3.ProviderFailureTests.test_offline_provider_jobs_are_requeued_and_not_scheduled) ... [agent] job 1 (template) started (pid 9706)
+test_offline_provider_jobs_are_requeued_and_not_scheduled (e3_runtime.tests.test_e3.ProviderFailureTests.test_offline_provider_jobs_are_requeued_and_not_scheduled) ... [agent] job 1 (template) started (pid 28018)
 ok
-test_server_restart_does_not_disturb_running_job (e3_runtime.tests.test_e3.ProviderFailureTests.test_server_restart_does_not_disturb_running_job) ... [agent] job 1 (template) started (pid 9708)
+test_server_restart_does_not_disturb_running_job (e3_runtime.tests.test_e3.ProviderFailureTests.test_server_restart_does_not_disturb_running_job) ... [agent] job 1 (template) started (pid 28020)
 [agent] job 1 failed (exit code 1): ModuleNotFoundError: No module named 'numpy'
 ok
 test_unapproved_provider_receives_no_jobs (e3_runtime.tests.test_e3.ProviderFailureTests.test_unapproved_provider_receives_no_jobs) ... ok
@@ -134,9 +134,9 @@ Traceback (most recent call last):
   File "/home/omkar/ACT mini P/gpu_scheduler/e3_runtime/tests/test_e3.py", line 168, in test_simultaneous_requests_run_by_priority_one_at_a_time
     self.assertLessEqual(e.repo.get_job(b)["end_time"], e.repo.get_job(a)["start_time"] + 1)
     ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-AssertionError: 1797572932.909918 not less than or equal to 1797572931.7654297
+AssertionError: 1797575889.7595735 not less than or equal to 1797575888.6148193
 
 ----------------------------------------------------------------------
-Ran 98 tests in 40.253s
+Ran 98 tests in 43.216s
 
 FAILED (failures=2)
