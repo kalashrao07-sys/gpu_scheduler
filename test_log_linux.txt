@@ -1,0 +1,142 @@
+test_held_job_is_re_evaluated_when_a_gpu_appears_fr13 (e1_scheduling.tests.test_e1.PassTests.test_held_job_is_re_evaluated_when_a_gpu_appears_fr13) ... ok
+test_higher_priority_gets_the_only_gpu (e1_scheduling.tests.test_e1.PassTests.test_higher_priority_gets_the_only_gpu) ... ok
+test_nfr8_nfr9_6_gpus_20_jobs_zero_violations (e1_scheduling.tests.test_e1.PassTests.test_nfr8_nfr9_6_gpus_20_jobs_zero_violations)
+Test fixture only: 6 GPU rows and 20 jobs in a throw-away database. ... ok
+test_every_gpu_is_evaluated_and_busy_ones_rejected (e1_scheduling.tests.test_e1.SelectionTests.test_every_gpu_is_evaluated_and_busy_ones_rejected) ... ok
+test_hc1_hold_reason (e1_scheduling.tests.test_e1.SelectionTests.test_hc1_hold_reason) ... ok
+test_hc2_hold_reason (e1_scheduling.tests.test_e1.SelectionTests.test_hc2_hold_reason) ... ok
+test_heap_order_priority_then_submission (e1_scheduling.tests.test_e1.SelectionTests.test_heap_order_priority_then_submission) ... ok
+test_single_candidate_rule (e1_scheduling.tests.test_e1.SelectionTests.test_single_candidate_rule) ... ok
+test_sp2_smaller_idle_gap_wins (e1_scheduling.tests.test_e1.SelectionTests.test_sp2_smaller_idle_gap_wins) ... ok
+test_sp3_used_only_when_sp2_ties (e1_scheduling.tests.test_e1.SelectionTests.test_sp3_used_only_when_sp2_ties) ... ok
+test_commit_rechecks_hc4_even_if_scheduler_is_bypassed (e1_scheduling.tests.test_e1.V2Tests.test_commit_rechecks_hc4_even_if_scheduler_is_bypassed) ... ok
+test_priority_order_between_simultaneous_users (e1_scheduling.tests.test_e1.V2Tests.test_priority_order_between_simultaneous_users) ... ok
+test_script_job_needs_script_mode (e1_scheduling.tests.test_e1.V2Tests.test_script_job_needs_script_mode) ... ok
+test_unapproved_or_offline_provider_is_never_used (e1_scheduling.tests.test_e1.V2Tests.test_unapproved_or_offline_provider_is_never_used) ... ok
+test_atomic_commit_success (e2_persistence.tests.test_e2.E2Tests.test_atomic_commit_success) ... ok
+test_cannot_assign_a_running_job_twice (e2_persistence.tests.test_e2.E2Tests.test_cannot_assign_a_running_job_twice) ... ok
+test_complete_releases_gpu_fr16 (e2_persistence.tests.test_e2.E2Tests.test_complete_releases_gpu_fr16) ... ok
+test_consistency_check_detects_damage (e2_persistence.tests.test_e2.E2Tests.test_consistency_check_detects_damage) ... ok
+test_database_rejects_invalid_values (e2_persistence.tests.test_e2.E2Tests.test_database_rejects_invalid_values) ... ok
+test_hc1_enforced_inside_the_database (e2_persistence.tests.test_e2.E2Tests.test_hc1_enforced_inside_the_database) ... ok
+test_hc2_enforced_inside_the_database (e2_persistence.tests.test_e2.E2Tests.test_hc2_enforced_inside_the_database) ... ok
+test_login (e2_persistence.tests.test_e2.E2Tests.test_login) ... ok
+test_nfr1_failure_before_commit_leaves_nothing_behind (e2_persistence.tests.test_e2.E2Tests.test_nfr1_failure_before_commit_leaves_nothing_behind) ... ok
+test_remove_gpu_blocked_while_running_uc6 (e2_persistence.tests.test_e2.E2Tests.test_remove_gpu_blocked_while_running_uc6) ... ok
+test_requeue_frees_gpu_and_clears_assignment (e2_persistence.tests.test_e2.E2Tests.test_requeue_frees_gpu_and_clears_assignment) ... ok
+test_file_count_and_total_limits (e2_persistence.tests.test_e2.V3Tests.test_file_count_and_total_limits) ... ok
+test_files_are_saved_per_user_and_validated (e2_persistence.tests.test_e2.V3Tests.test_files_are_saved_per_user_and_validated) ... ok
+test_session_job_and_terminal_relay (e2_persistence.tests.test_e2.V3Tests.test_session_job_and_terminal_relay) ... ok
+test_terminal_state_is_cleared_when_job_ends (e2_persistence.tests.test_e2.V3Tests.test_terminal_state_is_cleared_when_job_ends) ... ok
+test_docker_command_is_locked_down (e3_runtime.tests.test_e3.AgentSafetyTests.test_docker_command_is_locked_down) ... ok
+test_nvidia_smi_output_is_parsed (e3_runtime.tests.test_e3.AgentSafetyTests.test_nvidia_smi_output_is_parsed)
+The exact format nvidia-smi prints on the target laptop (RTX 2050, 4096 MiB). ... ok
+test_orphan_containers_are_removed_after_agent_restart (e3_runtime.tests.test_e3.AgentSafetyTests.test_orphan_containers_are_removed_after_agent_restart) ... ok
+test_project_files_cannot_escape_the_job_folder (e3_runtime.tests.test_e3.AgentSafetyTests.test_project_files_cannot_escape_the_job_folder) ... ok
+test_symlink_escape_is_rejected (e3_runtime.tests.test_e3.AgentSafetyTests.test_symlink_escape_is_rejected) ... ok
+test_user_code_refused_unless_sandbox_enabled (e3_runtime.tests.test_e3.AgentSafetyTests.test_user_code_refused_unless_sandbox_enabled) ... ok
+test_nfr4_kill_scheduler_inside_commit_5_times (e3_runtime.tests.test_e3.CrashTests.test_nfr4_kill_scheduler_inside_commit_5_times) ... ok
+test_job_runs_end_to_end_with_live_log (e3_runtime.tests.test_e3.PlatformFlowTests.test_job_runs_end_to_end_with_live_log) ... [agent] job 1 (template) started (pid 9683)
+[agent] job 1 failed (exit code 1): ModuleNotFoundError: No module named 'numpy'
+FAIL
+test_job_that_ignores_its_duration_is_killed (e3_runtime.tests.test_e3.PlatformFlowTests.test_job_that_ignores_its_duration_is_killed) ... [agent] job 1 (template) started (pid 9684)
+[agent] job 1 stopped: exceeded the declared duration
+ok
+test_script_job_waits_when_provider_has_scripts_off (e3_runtime.tests.test_e3.PlatformFlowTests.test_script_job_waits_when_provider_has_scripts_off) ... ok
+test_simultaneous_requests_run_by_priority_one_at_a_time (e3_runtime.tests.test_e3.PlatformFlowTests.test_simultaneous_requests_run_by_priority_one_at_a_time) ... [agent] job 2 (template) started (pid 9686)
+[agent] job 2 failed (exit code 1): ModuleNotFoundError: No module named 'numpy'
+[agent] job 1 (template) started (pid 9694)
+[agent] job 1 failed (exit code 1): ModuleNotFoundError: No module named 'numpy'
+FAIL
+test_stop_button_kills_a_running_job (e3_runtime.tests.test_e3.PlatformFlowTests.test_stop_button_kills_a_running_job) ... [agent] job 1 (script) started (pid 9695)
+[agent] job 1 stopped by user
+ok
+test_terminal_relay_between_browser_and_job_sandbox (e3_runtime.tests.test_e3.PlatformFlowTests.test_terminal_relay_between_browser_and_job_sandbox) ... [agent] job 1 (script) started (pid 9698)
+[agent] job 1 stopped by user
+ok
+test_user_script_runs_from_editor_project_and_streams_output (e3_runtime.tests.test_e3.PlatformFlowTests.test_user_script_runs_from_editor_project_and_streams_output) ... [agent] job 1 (script) started (pid 9701)
+[agent] job 1 finished
+ok
+test_agent_restart_kills_orphans_and_server_requeues (e3_runtime.tests.test_e3.ProviderFailureTests.test_agent_restart_kills_orphans_and_server_requeues) ... [agent] job 1 (template) started (pid 9702)
+ok
+test_bad_token_and_foreign_job_are_refused (e3_runtime.tests.test_e3.ProviderFailureTests.test_bad_token_and_foreign_job_are_refused) ... [agent] job 1 (template) started (pid 9705)
+ok
+test_offline_provider_jobs_are_requeued_and_not_scheduled (e3_runtime.tests.test_e3.ProviderFailureTests.test_offline_provider_jobs_are_requeued_and_not_scheduled) ... [agent] job 1 (template) started (pid 9706)
+ok
+test_server_restart_does_not_disturb_running_job (e3_runtime.tests.test_e3.ProviderFailureTests.test_server_restart_does_not_disturb_running_job) ... [agent] job 1 (template) started (pid 9708)
+[agent] job 1 failed (exit code 1): ModuleNotFoundError: No module named 'numpy'
+ok
+test_unapproved_provider_receives_no_jobs (e3_runtime.tests.test_e3.ProviderFailureTests.test_unapproved_provider_receives_no_jobs) ... ok
+test_admin_pages_are_server_side_guarded_fr19_fr20 (e4_web.tests.test_e4.E4Tests.test_admin_pages_are_server_side_guarded_fr19_fr20) ... ok
+test_admin_stats_and_fleet_view (e4_web.tests.test_e4.E4Tests.test_admin_stats_and_fleet_view) ... ok
+test_connect_page_renders (e4_web.tests.test_e4.E4Tests.test_connect_page_renders) ... ok
+test_deadline_is_optional_metadata_fr2 (e4_web.tests.test_e4.E4Tests.test_deadline_is_optional_metadata_fr2) ... ok
+test_decline_provider_request (e4_web.tests.test_e4.E4Tests.test_decline_provider_request) ... ok
+test_editor_file_api_is_private_validated_and_exportable (e4_web.tests.test_e4.E4Tests.test_editor_file_api_is_private_validated_and_exportable) ... ok
+test_form_post_with_token_works_and_pages_render (e4_web.tests.test_e4.E4Tests.test_form_post_with_token_works_and_pages_render) ... ok
+test_form_post_without_csrf_token_is_rejected (e4_web.tests.test_e4.E4Tests.test_form_post_without_csrf_token_is_rejected) ... ok
+test_html_is_escaped (e4_web.tests.test_e4.E4Tests.test_html_is_escaped) ... ok
+test_invalid_input_rejected_and_never_stored_fr3 (e4_web.tests.test_e4.E4Tests.test_invalid_input_rejected_and_never_stored_fr3) ... ok
+test_login_required (e4_web.tests.test_e4.E4Tests.test_login_required) ... ok
+test_new_admin_pages_render_and_are_admin_only (e4_web.tests.test_e4.E4Tests.test_new_admin_pages_render_and_are_admin_only) ... ok
+test_own_job_only_fr18 (e4_web.tests.test_e4.E4Tests.test_own_job_only_fr18) ... ok
+test_pool_hides_other_users_names (e4_web.tests.test_e4.E4Tests.test_pool_hides_other_users_names) ... ok
+test_provider_registration_by_admin_only_and_auto_approved (e4_web.tests.test_e4.E4Tests.test_provider_registration_by_admin_only_and_auto_approved) ... ok
+test_remove_gpu_with_running_job_blocked_uc6 (e4_web.tests.test_e4.E4Tests.test_remove_gpu_with_running_job_blocked_uc6) ... ok
+test_script_job_validation_and_live_log_access (e4_web.tests.test_e4.E4Tests.test_script_job_validation_and_live_log_access) ... ok
+test_simulated_gpus_are_refused_until_approved (e4_web.tests.test_e4.E4Tests.test_simulated_gpus_are_refused_until_approved) ... ok
+test_stop_and_cancel (e4_web.tests.test_e4.E4Tests.test_stop_and_cancel) ... ok
+test_terminal_only_for_owner_of_running_user_code (e4_web.tests.test_e4.E4Tests.test_terminal_only_for_owner_of_running_user_code) ... ok
+test_valid_submission_fr1 (e4_web.tests.test_e4.E4Tests.test_valid_submission_fr1) ... ok
+test_wrong_password_and_lockout (e4_web.tests.test_e4.E4Tests.test_wrong_password_and_lockout) ... ok
+test_commit_rechecks_rules (e4_web.tests.test_portal.EconomyTests.test_commit_rechecks_rules) ... ok
+test_pause_hides_gpu_and_owner_stop_marks_jobs (e4_web.tests.test_portal.EconomyTests.test_pause_hides_gpu_and_owner_stop_marks_jobs) ... ok
+test_run_and_settlement (e4_web.tests.test_portal.EconomyTests.test_run_and_settlement) ... ok
+test_too_expensive_and_poor_jobs_are_held (e4_web.tests.test_portal.EconomyTests.test_too_expensive_and_poor_jobs_are_held) ... ok
+test_trusted_rent_free (e4_web.tests.test_portal.EconomyTests.test_trusted_rent_free) ... ok
+test_wallet_gone_and_editor_needs_allocation (e4_web.tests.test_portal.NoWalletTests.test_wallet_gone_and_editor_needs_allocation) ... ok
+test_admin_gpu_management (e4_web.tests.test_portal.PortalWebTests.test_admin_gpu_management) ... ok
+test_admin_grants_credits_only_admin (e4_web.tests.test_portal.PortalWebTests.test_admin_grants_credits_only_admin) ... ok
+test_college_admin_registers_auto_approved_node (e4_web.tests.test_portal.PortalWebTests.test_college_admin_registers_auto_approved_node) ... ok
+test_college_hides_exchange (e4_web.tests.test_portal.PortalWebTests.test_college_hides_exchange) ... ok
+test_editor_files_rename_delete_and_gpu_status (e4_web.tests.test_portal.PortalWebTests.test_editor_files_rename_delete_and_gpu_status) ... ok
+test_exchange_signup_and_share_flow (e4_web.tests.test_portal.PortalWebTests.test_exchange_signup_and_share_flow) ... ok
+test_rate_and_privacy (e4_web.tests.test_portal.RulesTests.test_rate_and_privacy) ... ok
+test_window (e4_web.tests.test_portal.RulesTests.test_window) ... ok
+test_cheapest_wins_before_idle_time (e4_web.tests.test_portal.SelectionTests.test_cheapest_wins_before_idle_time) ... ok
+test_equal_price_falls_back_to_sp2 (e4_web.tests.test_portal.SelectionTests.test_equal_price_falls_back_to_sp2) ... ok
+test_holds (e4_web.tests.test_portal.SelectionTests.test_holds) ... ok
+test_01_concurrent_submissions (e4_web.tests.test_scenarios.Scenarios.test_01_concurrent_submissions) ... ok
+test_02_03_04_contention_queue_then_assign (e4_web.tests.test_scenarios.Scenarios.test_02_03_04_contention_queue_then_assign) ... ok
+test_05_no_gpu_never_runs (e4_web.tests.test_scenarios.Scenarios.test_05_no_gpu_never_runs) ... ok
+test_06_worker_disconnect_requeues (e4_web.tests.test_scenarios.Scenarios.test_06_worker_disconnect_requeues) ... ok
+test_07_cancel (e4_web.tests.test_scenarios.Scenarios.test_07_cancel) ... ok
+test_07b_timeout_closes_overdue_job (e4_web.tests.test_scenarios.Scenarios.test_07b_timeout_closes_overdue_job) ... ok
+test_08_admin_gpu_changes_affect_scheduling (e4_web.tests.test_scenarios.Scenarios.test_08_admin_gpu_changes_affect_scheduling) ... ok
+test_09_editor_file_operations (e4_web.tests.test_scenarios.Scenarios.test_09_editor_file_operations) ... ok
+test_10_successful_execution_output (e4_web.tests.test_scenarios.Scenarios.test_10_successful_execution_output) ... ok
+test_11_auth_restrictions (e4_web.tests.test_scenarios.Scenarios.test_11_auth_restrictions) ... ok
+test_12_database_failure_and_recovery (e4_web.tests.test_scenarios.Scenarios.test_12_database_failure_and_recovery) ... ok
+
+======================================================================
+FAIL: test_job_runs_end_to_end_with_live_log (e3_runtime.tests.test_e3.PlatformFlowTests.test_job_runs_end_to_end_with_live_log)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/omkar/ACT mini P/gpu_scheduler/e3_runtime/tests/test_e3.py", line 153, in test_job_runs_end_to_end_with_live_log
+    self.assertTrue(job["result_note"].startswith("finished"), job["result_note"])
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : failed (exit code 1): ModuleNotFoundError: No module named 'numpy'
+
+======================================================================
+FAIL: test_simultaneous_requests_run_by_priority_one_at_a_time (e3_runtime.tests.test_e3.PlatformFlowTests.test_simultaneous_requests_run_by_priority_one_at_a_time)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/omkar/ACT mini P/gpu_scheduler/e3_runtime/tests/test_e3.py", line 168, in test_simultaneous_requests_run_by_priority_one_at_a_time
+    self.assertLessEqual(e.repo.get_job(b)["end_time"], e.repo.get_job(a)["start_time"] + 1)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 1797572932.909918 not less than or equal to 1797572931.7654297
+
+----------------------------------------------------------------------
+Ran 98 tests in 40.253s
+
+FAILED (failures=2)
